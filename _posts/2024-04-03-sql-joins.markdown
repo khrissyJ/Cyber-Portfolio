@@ -9,5 +9,5 @@ alt: image-alt
 project-url: 
 
 # Once you've completed your project, update the 'description' below to this one: Implemented various JOIN commands (inner, left, right, self, and cross) in MySQL, utilizing UNION and UNION ALL to efficiently combine and query data from multiple tables.
-description: Coming Soon
+description: Coming Soon!
 ---
